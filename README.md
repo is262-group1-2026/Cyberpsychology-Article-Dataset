@@ -23,13 +23,41 @@ Links to publications that cite or use the data: N/A
 Links to other publicly accessible locations of the data: N/A
 Links/relationships to ancillary data sets:
 Was data derived from another source?
-If yes, list source(s): Cyberpsychology: Journal of Psychosocial Research on Cyberspace Human Communication & Technology APA PsychInfo The British Medical Journal Computers in Human Behavior Reports First Monday Journal of Medical Internet Research Psychology and Sexuality Psychology Health & Medicine The Journal of Sex Research Group Processes & Intergroup Relations International Journal of Adolescence and Youth Computers in Human Behavior Reports Archives of Sexual Behavior Journal of Media Psychology Current Psychology Personality & Social Psychology Bulletin International Journal of Human–Computer Interaction Social Science & Medicine- Mental Health Journal of Aggression, Maltreatment, and Trauma Acta Psychologica International Forum on Psychoanalysis Traffic Injury Prevention Sex Roles - A Journal of Research
-Recommended citation for this dataset:
+If yes, list source(s): 
+Cyberpsychology: Journal of Psychosocial Research on Cyberspace Human Communication & Technology 
+APA PsychInfo 
+The British Medical Journal Computers in Human Behavior Reports 
+First Monday 
+Journal of Medical Internet Research 
+Psychology and Sexuality 
+Psychology Health & Medicine 
+The Journal of Sex Research 
+Group Processes & Intergroup Relations 
+International Journal of Adolescence and Youth 
+Computers in Human Behavior Reports 
+Archives of Sexual Behavior 
+Journal of Media Psychology 
+Current Psychology 
+Personality & Social Psychology Bulletin
+International Journal of Human–Computer Interaction 
+Social Science & Medicine- Mental Health 
+Journal of Aggression, Maltreatment, and Trauma 
+Acta Psychologica 
+International Forum on Psychoanalysis 
+Traffic Injury Prevention 
+Sex Roles - A Journal of Research
+
+
 DATA & FILE OVERVIEW
 
-File List: /Cyberpsychology_Article_Dataset.csv /Cyberpsychology_Article_Dataset_README.md /Cyberpsychology_Article_Dataset_DataCurationProfile.pdf
+File List: 
 
-/Cyberpsychology_Article_Dataset.csv is the dataset. /Cyberpsychology_Article_Dataset_README.txt contains information about the dataset. /README.md on Github.com is the GitHub compatible version of the same README in /Cyberpsychology_Article_Dataset_README.md.Cyberpsychology_Article_Dataset_DataCurationProfile.pdf is the Data Curation Profile providing analysis of the dataset.
+/Cyberpsychology_Article_Dataset.csv 
+/Cyberpsychology_Article_Dataset_DataCurationProfile.pdf
+/Cyberpsychology_Article_Dataset_README.txt 
+/Cyberpsychology-Article-Dataset/README.md 
+
+/Cyberpsychology_Article_Dataset.csv is the dataset. /Cyberpsychology_Article_Dataset_README.txt contains information about the dataset. /Cyberpsychology-Article-Dataset/README.md on Github.com is the GitHub compatible version of /Cyberpsychology_Article_Dataset_README.txt. /Cyberpsychology_Article_Dataset_README.md.Cyberpsychology_Article_Dataset_DataCurationProfile.pdf is the Data Curation Profile providing analysis of the dataset.
 
 METHODOLOGICAL INFORMATION 
 
