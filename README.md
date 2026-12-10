@@ -2,7 +2,9 @@ CYBERPSYCHOLOGY ARTICLE DATASET README
 
 This README file was generated on 2026-11-20 by Imani Diltz, Estefania Gonzalez & Dominique Hildebrand
 
-GENERAL INFORMATION Title of Dataset: Cyberpsychology Article Dataset
+GENERAL INFORMATION 
+
+Title of Dataset: Cyberpsychology Article Dataset
 
 Author/Associate or Co-investigator Information Name: Imani Diltz ORCID: N/A Institution: University of California, Los Angeles Address: 300 Charles E. Young Drive North, Los Angeles, CA 90095 Email: idiltz@g.ucla.edu
 
@@ -13,6 +15,7 @@ Author/Associate or Co-investigator Information Name: Dominique Hildebrand ORCID
 Date of data collection: 2026-10-20 - 2026-11-27
 Geographic location of data collection: Los Angeles, California, United States
 Information about funding sources that supported the collection of the data: None received
+
 SHARING/ACCESS INFORMATION (DH)
 
 Licenses/restrictions placed on the data: None
@@ -28,7 +31,9 @@ File List: /Cyberpsychology_Article_Dataset.csv /Cyberpsychology_Article_Dataset
 
 /Cyberpsychology_Article_Dataset.csv is the dataset. /Cyberpsychology_Article_Dataset_README.md contains information about the dataset. README.md on Github.com is the GitHub compatible version of the same README in /Cyberpsychology_Article_Dataset_README.md.Cyberpsychology_Article_Dataset_DataCurationProfile.pdf is the Data Curation Profile providing analysis of the dataset.
 
-METHODOLOGICAL INFORMATION Description of methods used for collection/generation of data:
+METHODOLOGICAL INFORMATION 
+
+Description of methods used for collection/generation of data:
 
 To collect our data, we utilized research guides from UCLA and The Technological University of the Shannon libraries to find 80 articles published across 25 journals.
 Methods for processing the data:
