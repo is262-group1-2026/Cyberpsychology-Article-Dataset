@@ -1,4 +1,4 @@
-#Cyberpsychology Article Dataset README# 
+#Cyberpsychology Article Dataset README
 
 This README file was generated on 2026-11-20 by Imani Diltz, Estefania Gonzalez & Dominique Hildebrand
 
