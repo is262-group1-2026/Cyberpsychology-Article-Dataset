@@ -67,10 +67,10 @@ DATA & FILE OVERVIEW
 
 File List: 
 /Cyberpsychology_Article_Dataset.csv
-/Cyberpsychology_Article_Dataset_README.txt 
+/Cyberpsychology_Article_Dataset_README.md
 /Cyberpsychology_Article_Dataset_DataCurationProfile.pdf 
 
-/Cyberpsychology_Article_Dataset.csv is the dataset. README.md contains information about the dataset. /Cyberpsychology_Article_Dataset_DataCurationProfile.pdf  is the Data Curation Profile providing analysis of the dataset. 
+/Cyberpsychology_Article_Dataset.csv is the dataset. /Cyberpsychology_Article_Dataset_README.md contains information about the dataset. /Cyberpsychology_Article_Dataset_DataCurationProfile.pdf  is the Data Curation Profile providing analysis of the dataset. 
 
 METHODOLOGICAL INFORMATION 
 Description of methods used for collection/generation of data:
