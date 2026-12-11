@@ -1,7 +1,7 @@
 ﻿CYBERPSYCHOLOGY ARTICLE DATASET  README 
 
 
-This README file was generated on 2026-11-20 by Imani Diltz, Estefania Gonzalez & Dominic Hildebrand
+This README file was generated on 2026-11-20 by Imani Diltz, Estefania Gonzalez & Dominique Hildebrand
 
 
 GENERAL INFORMATION
