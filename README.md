@@ -77,39 +77,39 @@ Number of cases/rows: 80
 Variable List: <list variable name(s), description(s), unit(s) and value labels as appropriate for each>
 DOI/URL Uniform Resource Locator is a potentially changeable web address where content lives online. Digital Object Identifier is a permanent unique string of characters for an academic or digital work that always redirects to its current location even if the web address changes.
 
-Title Name of the selected articles used in this data examination.
+Title: Name of the selected articles used in this data examination.
 
-Author Contributors to the research and article.
+Author: Contributors to the research and article.
 
-Journal Name Name of the periodical publication where researchers share new findings, theories, and critical reviews with other experts.
+Journal Name: Name of the periodical publication where researchers share new findings, theories, and critical reviews with other experts.
 
-Pub. Year The year in which the article was published.
+Pub. Year: The year in which the article was published.
 
-Key Words A specific word or short phrase that captures the core concepts.
+Key Words: A specific word or short phrase that captures the core concepts.
 
-Data Collected Systemic observations and measurements gathered by researchers.
+Data Collected: Systemic observations and measurements gathered by researchers.
 
-Examines Describes and highlights core focus, purpose, or research question of the study.
+Examines: Describes and highlights core focus, purpose, or research question of the study.
 
-Constructs Identifies the specific human behaviors, attitudes, or psychological states measured as variables.
+Constructs: Identifies the specific human behaviors, attitudes, or psychological states measured as variables.
 
-Sample Collected Who or what was studied, including the total sample size, subgroup breakdowns (where applicable), and key demographic characteristics (where applicable).
+Sample Collected: Who or what was studied, including the total sample size, subgroup breakdowns (where applicable), and key demographic characteristics (where applicable).
 
-Monetary Compensation Notes if participants were paid.
+Monetary Compensation: Notes if participants were paid.
 
-Data Deposited? Confirms whether or not a paper was deposited into a repository.
+Data Deposited?: Confirms whether or not a paper was deposited into a repository.
 
-DOI/URL of Data Deposit If data was deposited into a repository, a DOI or URL links to its resource.
+DOI/URL of Data Deposit: If data was deposited into a repository, a DOI or URL links to its resource.
 
-What data repository? If data was deposited, and DOI/URL is linked to its resource, the name of the repository is provided.
+What data repository?: If data was deposited, and DOI/URL is linked to its resource, the name of the repository is provided.
 
-DOI of Cited Data Paper Defines the permanent DOI for the standalone dataset or data descriptor article that houses the raw data used in the study.
+DOI of Cited Data Paper: Defines the permanent DOI for the standalone dataset or data descriptor article that houses the raw data used in the study.
 
-Funding Source States who paid for or financially supported the research.
+Funding Source: States who paid for or financially supported the research.
 
-Paywall Notes whether payment or an institutional login is required to view the full article beyond the abstract, or if it is Open Access and freely available to all readers.
+Paywall: Notes whether payment or an institutional login is required to view the full article beyond the abstract, or if it is Open Access and freely available to all readers.
 
-AI Use Notes whether the authors disclosed using artificial intelligence tools during the research or manuscript preparation process, and specifies that state purpose (e.g., translation, grammar editing, data coding, or non reported).
+AI Use: Notes whether the authors disclosed using artificial intelligence tools during the research or manuscript preparation process, and specifies that state purpose (e.g., translation, grammar editing, data coding, or non reported).
 
 Missing data codes: N/A
 Specialized formats or other abbreviations used: N/A
