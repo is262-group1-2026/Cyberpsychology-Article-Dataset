@@ -77,6 +77,8 @@ Number of cases/rows: 80
 Variable List: <list variable name(s), description(s), unit(s) and value labels as appropriate for each>
 DOI/URL Uniform Resource Locator is a potentially changeable web address where content lives online. Digital Object Identifier is a permanent unique string of characters for an academic or digital work that always redirects to its current location even if the web address changes.
 
+DOI/URL: Uniform Resource Locator is a potentially changeable web address where content lives online. Digital Object Identifier is a permanent unique string of characters for an academic or digital work that always redirects to its current location even if the web address changes. 
+
 Title: Name of the selected articles used in this data examination.
 
 Author: Contributors to the research and article.
